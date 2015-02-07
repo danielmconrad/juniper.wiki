@@ -1,7 +1,7 @@
-### Implementation Features
+### Installation / Implementation
 * Custom Nginx settings
 * Variables in start/stop scripts
-  * allows for things like `forever start index.js --sourceDir={{dir}}`
+  * Allows for `forever start index.js --sourceDir={{dir}}`
 
 
 ### Development / Contribution
