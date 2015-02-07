@@ -9,4 +9,4 @@
 
 
 ### Development / Contribution
-* Use [npub](https://www.npmjs.com/package/npub#readme)
+* Document standard use of [npub](https://www.npmjs.com/package/npub#readme)
