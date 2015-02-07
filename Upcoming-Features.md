@@ -11,3 +11,4 @@
 
 ### Development / Contribution
 * Document standard use of [npub](https://www.npmjs.com/package/npub#readme)
+* Finish tests
