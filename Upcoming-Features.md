@@ -5,4 +5,4 @@
 
 
 ### Development / Contribution
-* use [npub](https://www.npmjs.com/package/npub#readme)
+* Use [npub](https://www.npmjs.com/package/npub#readme)
