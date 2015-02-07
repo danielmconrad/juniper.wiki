@@ -1,5 +1,4 @@
-### Nginx Config
-* custom config settings
-
-### Sites Config
-* variables in start/stop scripts
+### Config
+* Custom Nginx settings
+* Variables in start/stop scripts
+  * allows for things like `forever start index.js --sourceDir={{dir}}`
