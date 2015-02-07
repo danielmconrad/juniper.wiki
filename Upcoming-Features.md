@@ -1,4 +1,5 @@
 ### Installation / Implementation
+* Stop one site without stopping all
 * Full Linux support
 * Multi-domain support
   * `['mysite.com', 'www.mysite.com']`
