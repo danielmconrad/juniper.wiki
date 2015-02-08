@@ -1,7 +1,6 @@
 ### Installation / Implementation
 * Stop one site without stopping all
 * Remote configuration file on create/init
-* Full Linux support
 * Multi-domain support
   * `['mysite.com', 'www.mysite.com']`
 * Custom Nginx settings
