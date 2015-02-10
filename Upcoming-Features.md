@@ -4,6 +4,7 @@
 * Multi-domain support
   * `['mysite.com', 'www.mysite.com']`
 * Custom Nginx settings
+  * Using [mime-types](https://github.com/jshttp/mime-types)
 * Variables in start/stop scripts
   * Allows for `forever start index.js --sourceDir={{dir}}`
 * Windows support
